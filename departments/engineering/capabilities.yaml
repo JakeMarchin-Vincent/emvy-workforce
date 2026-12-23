@@ -1,0 +1,9 @@
+version: 1
+role: engineering
+skill: "Allocate safely"
+tool: tools/batch.mjs#delivery
+workflow: workflows/run.mjs
+optional_adapter: plugins/proposals.mjs
+permissions: draft-only
+fallback: stop-and-recheck
+check: evals/offline.test.mjs

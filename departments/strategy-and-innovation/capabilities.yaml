@@ -1,0 +1,9 @@
+version: 1
+role: strategy-and-innovation
+skill: "Choose a split"
+tool: tools/batch.mjs#planning
+workflow: workflows/run.mjs
+optional_adapter: plugins/proposals.mjs
+permissions: draft-only
+fallback: stop-and-recheck
+check: evals/offline.test.mjs

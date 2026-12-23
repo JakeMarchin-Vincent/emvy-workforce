@@ -1,0 +1,9 @@
+version: 1
+role: quality
+skill: "Reconcile independently"
+tool: tools/batch.mjs#assurance
+workflow: workflows/run.mjs
+optional_adapter: plugins/proposals.mjs
+permissions: draft-only
+fallback: stop-and-recheck
+check: evals/offline.test.mjs

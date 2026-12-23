@@ -1,0 +1,7 @@
+/* Timeline: reveal the date once, then settle the decision. */
+@media (prefers-reduced-motion:no-preference) {
+  .notice {animation: reveal .36s ease-out both}
+  .decision {animation: settle .22s .36s ease-out both}
+}
+@keyframes reveal {from {opacity:0; transform:translateY(7px)} to {opacity:1; transform:none}}
+@keyframes settle {from {opacity:0; transform:translateX(-5px)} to {opacity:1; transform:none}}

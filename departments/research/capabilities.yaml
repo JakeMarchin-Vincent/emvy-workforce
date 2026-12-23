@@ -1,0 +1,9 @@
+version: 1
+role: research
+skill: "Compare capacity"
+tool: tools/batch.mjs#insight
+workflow: workflows/run.mjs
+optional_adapter: plugins/proposals.mjs
+permissions: draft-only
+fallback: stop-and-recheck
+check: evals/offline.test.mjs

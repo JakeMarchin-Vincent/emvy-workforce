@@ -1,0 +1,9 @@
+version: 1
+role: business-development
+skill: "Classify load"
+tool: tools/batch.mjs#demand
+workflow: workflows/run.mjs
+optional_adapter: plugins/proposals.mjs
+permissions: draft-only
+fallback: stop-and-recheck
+check: evals/offline.test.mjs
